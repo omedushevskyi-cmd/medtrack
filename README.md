@@ -13,17 +13,13 @@ This is a simple RESTful API for tracking patient and doctor visits. The system 
 
 ### 1. Local Setup
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/your-username/medtrack.git](https://github.com/your-username/medtrack.git)
-    cd medtrack
-    ```
-2.  **Configure MySQL:**
+
+1.  **Configure MySQL:**
     * Ensure you have a running MySQL instance.
     * Update the database connection properties in `src/main/resources/application.yml` under the `local` profile to match your credentials.
     * The application will automatically create the tables and seed initial data from `src/main/resources/db/dump.sql` on startup.
 
-3.  **Run the application:**
+2.  **Run the application:**
     ```bash
     mvn spring-boot:run -Dspring-boot.run.profiles=local
     ```
